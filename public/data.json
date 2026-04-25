@@ -1,0 +1,132 @@
+{
+  "name": "Anirudha Chari",
+  "title": "Engineering Lead",
+  "summary": "Engineering Lead with 5 years of experience in enterprise Java application development, platform modernization, and cloud-native architecture, with a proven track record of migrating legacy monolithic systems to microservices and driving CI/CD adoption.",
+  "about": "I am an accomplished Engineering Lead with over five years of hands-on experience in architecting and delivering high-performance enterprise Java applications. My expertise spans platform modernization, migrating complex monolithic systems to scalable microservices architectures, and implementing robust cloud-native solutions. I thrive on leading cross-functional teams, fostering engineering excellence, and continuously optimizing systems to achieve exceptional throughput and reliability. I am passionate about mentoring engineers and driving technical transformations that deliver significant business impact.",
+  "skills": [
+    "Java (8, 11, 17)",
+    "SQL",
+    "Jakarta EE",
+    "EJB",
+    "WebSphere Application Server",
+    "WebSphere Liberty",
+    "Microservices",
+    "Monolith-to-Microservices Migration",
+    "Asynchronous Processing",
+    "REST APIs",
+    "Java Executor Service",
+    "Thread Management",
+    "Async Design Patterns",
+    "LDAP",
+    "IBM Verify Identity Manager",
+    "Authorization (AuthZ)",
+    "SSO",
+    "Travis CI",
+    "Docker",
+    "Kubernetes",
+    "Agile / Scrum",
+    "Performance Engineering",
+    "Code Review",
+    "Technical Leadership"
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "title": "ARC Platform Performance Engineering & Asynchronous Processing Pipeline",
+      "description": "Spearheaded targeted code optimizations across the ARC platform, delivering measurable throughput improvements. Architected an asynchronous processing pipeline for long-running operations, eliminating thread-blocking bottlenecks and significantly improving platform responsiveness under load.",
+      "tech": [
+        "Java",
+        "Microservices",
+        "Asynchronous Processing",
+        "Performance Engineering",
+        "REST APIs"
+      ],
+      "source": "derived_from_experience",
+      "link": ""
+    },
+    {
+      "id": "2",
+      "title": "Enterprise Risk Approval Workflow Automation & API Development",
+      "description": "Designed and delivered an automated approval workflow engine to govern risk assessment processes, reducing manual intervention and accelerating governance cycle times. Led the design and development of enterprise-grade backend services and REST APIs, integrating with identity management systems to support secure, scalable access patterns.",
+      "tech": [
+        "Java",
+        "REST APIs",
+        "Microservices",
+        "Identity Management",
+        "Authorization"
+      ],
+      "source": "derived_from_experience",
+      "link": ""
+    }
+  ],
+  "certifications": [
+    {
+      "id": "c1",
+      "title": "Google Cloud Certified — Generative AI Leader",
+      "issuer": "Google Cloud",
+      "date": "",
+      "link": ""
+    },
+    {
+      "id": "c2",
+      "title": "IBM watsonx.ai — Technical Essentials",
+      "issuer": "IBM",
+      "date": "",
+      "link": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "e2",
+      "company": "Persistent Systems Limited",
+      "role": "Lead Software Engineer",
+      "date": "2024 — 2025",
+      "description": [
+        "Designed and delivered an automated approval workflow engine to govern risk assessment processes, reducing manual intervention and accelerating governance cycle times.",
+        "Led the design and development of enterprise-grade backend services and REST APIs, integrating with identity management systems for secure, scalable access.",
+        "Drove code reviews, performance tuning, and cross-team technical discussions to raise quality benchmarks and ensure on-time, production-ready delivery."
+      ]
+    },
+    {
+      "id": "e1",
+      "company": "Persistent Systems Limited",
+      "role": "Engineering Lead",
+      "date": "2025 — Present",
+      "description": [
+        "Spearheaded targeted code optimizations across the ARC platform, delivering measurable throughput improvements and increasing efficiency.",
+        "Architected an asynchronous processing pipeline for long-running operations, eliminating thread-blocking bottlenecks and significantly improving platform responsiveness under load.",
+        "Defined engineering standards and best practices, conducted architectural reviews, and mentored engineers to ensure consistent, high-quality delivery."
+      ]
+    },
+    {
+      "id": "e3",
+      "company": "Persistent Systems Limited",
+      "role": "Senior Software Engineer",
+      "date": "2023 — 2024",
+      "description": [
+        "Led end-to-end migration of the codebase from Java 8 to Java 17, adopting modern language features, strengthening security posture, and ensuring LTS compliance.",
+        "Architected a configurable LDAP provisioning system integrated with containerized IBM Verify Identity Manager, enabling enterprise-grade identity lifecycle management.",
+        "Built client-side interfaces for an Authorization microservice, enabling fine-grained, attribute-based access control across distributed services.",
+        "Integrated Travis CI into the development lifecycle, establishing automated build, test, and deployment workflows that accelerated release cadence."
+      ]
+    },
+    {
+      "id": "e4",
+      "company": "Persistent Systems Limited",
+      "role": "Software Engineer",
+      "date": "2021 — 2023",
+      "description": [
+        "Contributed to the full-lifecycle modernization of a legacy monolithic application into a microservices architecture, improving deployment flexibility and scalability.",
+        "Migrated legacy EJB 2.0 components to EJB 3.2, reducing boilerplate, simplifying the component model, and aligning with modern Jakarta EE standards.",
+        "Refactored a thread-based concurrency model to the Java Executor Service framework, improving thread pool governance, resource efficiency, and reliability.",
+        "Participated in the migration of enterprise applications from WebSphere Application Server to WebSphere Liberty, reducing infrastructure overhead and improving deployment startup performance."
+      ]
+    }
+  ],
+  "contact": {
+    "email": "anirudhachari27@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/anirudha-chari",
+    "github": ""
+  },
+  "resumeUrl": "./Anirudha_Chari_Resume.pdf"
+}
